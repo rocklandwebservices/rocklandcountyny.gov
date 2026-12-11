@@ -8,4 +8,4 @@ sitemap: false
   <strong>Preview Mode:</strong> Testing component rendering before moving to index.md
 </div>
 
-{% include warning-alert.html %}
+{% include deparment-list-accordion.html %}
